@@ -4,7 +4,9 @@ A comprehensive, production-ready React + TypeScript application featuring a reu
 
 ## 🚀 Live Demo
 
-[View Live Demo](#) (Deploy on Vercel/Netlify and add link here)
+**[View Live Demo](https://edstruments-6ff8.vercel.app/)**
+
+**[GitHub Repository](https://github.com/Avinashkumar1307/-Edstruments)**
 
 ## 📋 Table of Contents
 
@@ -128,8 +130,8 @@ This project implements a sophisticated dynamic filtering system that can handle
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd dynamic-filter-system
+   git clone https://github.com/Avinashkumar1307/-Edstruments.git
+   cd -Edstruments
    ```
 
 2. **Install dependencies**
@@ -468,7 +470,10 @@ MIT License - feel free to use this project for learning or as a starting point 
 
 ## 👤 Author
 
-Built as a frontend development assessment project demonstrating advanced React, TypeScript, and architectural skills.
+**Avinash Kumar**
+GitHub: [@Avinashkumar1307](https://github.com/Avinashkumar1307)
+
+Built as a frontend development project demonstrating advanced React, TypeScript, and architectural skills.
 
 ## 🙏 Acknowledgments
 
@@ -478,9 +483,13 @@ Built as a frontend development assessment project demonstrating advanced React,
 
 ---
 
-**Note**: To deploy this application:
-1. Push to GitHub
+## 🚀 Deployment
+
+This application is deployed on Vercel and is live at [https://edstruments-6ff8.vercel.app/](https://edstruments-6ff8.vercel.app/)
+
+**To deploy your own instance:**
+1. Fork this repository
 2. Connect to Vercel/Netlify
 3. Build command: `npm run build`
 4. Output directory: `dist`
-5. Update live demo link in README
+5. Deploy automatically on push to main branch
