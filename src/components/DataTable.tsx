@@ -90,8 +90,8 @@ export const DataTable: React.FC<DataTableProps> = ({ data, totalRecords }) => {
         </Typography>
       </Box>
 
-      <TableContainer sx={{ maxHeight: 600 }}>
-        <Table stickyHeader size="small">
+      <TableContainer sx={{ maxHeight: 600, overflowX: 'auto' }}>
+        <Table stickyHeader size="small" sx={{ minWidth: 1200 }}>
           <TableHead>
             <TableRow>
               <TableCell>
