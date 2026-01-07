@@ -132,9 +132,11 @@ function App() {
         minHeight: '100vh',
         backgroundColor: 'background.default',
         py: 4,
+        overflowX: 'hidden',
+        width: '100%',
       }}
     >
-      <Container maxWidth="xl">
+      <Container maxWidth="xl" sx={{ px: { xs: 2, sm: 3 } }}>
         <Stack spacing={3}>
           {/* Header */}
           <Box>
